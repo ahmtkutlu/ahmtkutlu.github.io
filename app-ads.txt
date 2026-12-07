@@ -1,0 +1,2 @@
+# Google AdMob app-ads.txt for Spark Blocks (Kutlu Labs)
+google.com, pub-2243555105787003, DIRECT, f08c47fec0942fa0
